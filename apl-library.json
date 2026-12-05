@@ -1,0 +1,20 @@
+{
+  "name": "cybrid_api_organization_python",
+  "package": "cybrid-api-organization-python",
+  "version": "1.0.0",
+  "title": "مكتبة cybrid_api_organization_python — مكتبة cybrid_api_organization للغة APL للغة APL",
+  "description": "مكتبة cybrid_api_organization للغة APL. كلمات عربية للغة APL تلف حزمة cybrid_api_organization.",
+  "entry": "cybrid_api_organization_python_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cybrid-api-organization-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cybrid_api_organization_python"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cybrid_api_organization_python"
+}
